@@ -4,7 +4,7 @@
 
 # Hola, soy moder-io
 
-Me gustan los proyectos pequeños que permiten probar una idea pronto. Disfruto viendo qué pasa cuando un boceto se convierte en algo que alguien puede usar.
+Me gustan los proyectos que permiten probar una idea pronto. Disfruto viendo qué pasa cuando un boceto se convierte en algo que alguien puede usar.
 
 ## Lo que valoro en un proyecto
 
