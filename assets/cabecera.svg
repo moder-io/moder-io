@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="330" viewBox="0 0 920 330" role="img" aria-labelledby="title description">
   <title id="title">moder-io</title>
-  <desc id="description">Desarrollo web y Python, con una animación de puntos que recorren una órbita.</desc>
+  <desc id="description">Ideas, prototipos y experimentos, con una animación de puntos que recorren una órbita.</desc>
   <defs>
     <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
       <stop stop-color="#101d31"/>
@@ -36,7 +36,7 @@
   <g font-family="system-ui, sans-serif">
     <text x="58" y="91" fill="#83e9d0" font-size="16" font-weight="700" letter-spacing="3">PERFIL DE DESARROLLADOR</text>
     <text x="54" y="174" fill="#f1f5ff" font-size="80" font-weight="750" letter-spacing="-4">moder-io</text>
-    <text x="58" y="226" fill="#b8c7df" font-size="30">Desarrollo web y Python</text>
+    <text x="58" y="226" fill="#b8c7df" font-size="30">Ideas, prototipos y experimentos</text>
   </g>
   <g fill="none">
     <circle cx="704" cy="165" r="119" stroke="#526987" stroke-dasharray="2 8"/>

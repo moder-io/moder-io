@@ -1,22 +1,26 @@
 <p align="center">
-  <img src="./assets/cabecera.svg" alt="moder-io · Desarrollo web y Python" width="920">
+  <img src="./assets/cabecera.svg" alt="moder-io · Ideas, prototipos y experimentos" width="920">
 </p>
 
 # Hola, soy moder-io
 
-Desarrollo proyectos pequeños con **tecnologías web y Python**. Me gusta partir de una idea concreta, construir una primera versión y probarla para decidir qué mejorar.
+Me gustan los proyectos pequeños que permiten probar una idea pronto. Disfruto viendo qué pasa cuando un boceto se convierte en algo que alguien puede usar.
 
-## Qué construyo
-
-| Desarrollo web | Python |
-| --- | --- |
-| Páginas e interfaces. Uso **HTML** para estructurar el contenido, **CSS** para darle forma y **JavaScript** para añadir interacción. | Scripts y prototipos para experimentar con una idea, dividirla en pasos y comprobar cómo funciona. |
-
-## Tecnologías
+## Lo que valoro en un proyecto
 
 <p align="center">
-  <img src="./assets/tecnologias.svg" alt="Tecnologías: HTML, CSS, JavaScript y Python" width="920">
+  <img src="./assets/principios.svg" alt="Claridad, sencillez y atención al detalle" width="920">
 </p>
+
+- **Claridad.** Que se entienda rápido para qué sirve y por dónde empezar.
+- **Sencillez.** Que cada función tenga un propósito claro.
+- **Atención al detalle.** Que los textos, las interacciones y el acabado ayuden a usarlo.
+
+## Ideas por explorar
+
+- Prototipos interactivos que expliquen una idea al probarla.
+- Herramientas pequeñas que ahorren pasos en tareas repetitivas.
+- Visualizaciones que permitan entender unos datos de un vistazo.
 
 ## Cómo trabajo
 
