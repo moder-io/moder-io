@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="330" viewBox="0 0 920 330" role="img" aria-labelledby="title description">
+  <title id="title">moder-io</title>
+  <desc id="description">Desarrollo web y Python, con una animación de puntos que recorren una órbita.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101d31"/>
+      <stop offset="1" stop-color="#080f1d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop stop-color="#71efcb"/>
+      <stop offset="1" stop-color="#a9beff"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#294f6e" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#13273d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#819fc9" stroke-opacity=".13"/>
+    </pattern>
+    <clipPath id="panel-clip"><rect x="1" y="1" width="918" height="328" rx="25"/></clipPath>
+    <style>
+      .orbit { transform-origin: 704px 165px; animation: orbit 14s linear infinite; }
+      .orbit-secondary { animation-duration: 21s; animation-direction: reverse; }
+      @keyframes orbit { to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) { .orbit { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#panel-clip)">
+    <rect width="920" height="330" fill="url(#panel)"/>
+    <circle cx="704" cy="165" r="220" fill="url(#halo)"/>
+    <path d="M530 0h390v330H530z" fill="url(#grid)"/>
+    <path d="M0 294H920" stroke="#2b405a"/>
+    <path d="M58 294h119" stroke="url(#accent)" stroke-width="2"/>
+  </g>
+  <rect x="1" y="1" width="918" height="328" rx="25" fill="none" stroke="#2b405a" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="58" y="91" fill="#83e9d0" font-size="16" font-weight="700" letter-spacing="3">PERFIL DE DESARROLLADOR</text>
+    <text x="54" y="174" fill="#f1f5ff" font-size="80" font-weight="750" letter-spacing="-4">moder-io</text>
+    <text x="58" y="226" fill="#b8c7df" font-size="30">Desarrollo web y Python</text>
+  </g>
+  <g fill="none">
+    <circle cx="704" cy="165" r="119" stroke="#526987" stroke-dasharray="2 8"/>
+    <circle cx="704" cy="165" r="89" stroke="#6682aa" stroke-opacity=".7"/>
+    <path d="M704 53v224M592 165h224" stroke="#526987" stroke-opacity=".45"/>
+    <rect x="650" y="111" width="108" height="108" rx="24" fill="#121d32" stroke="url(#accent)" stroke-width="2"/>
+    <path d="m686 151-14 14 14 14m36-28 14 14-14 14m-10-36-16 44" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g class="orbit">
+    <circle cx="704" cy="46" r="11" fill="#71efcb" opacity=".19"/>
+    <circle cx="704" cy="46" r="5" fill="#71efcb"/>
+  </g>
+  <g class="orbit orbit-secondary">
+    <circle cx="793" cy="165" r="8" fill="#a9beff" opacity=".2"/>
+    <circle cx="793" cy="165" r="4" fill="#a9beff"/>
+  </g>
+</svg>

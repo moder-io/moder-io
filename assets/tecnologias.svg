@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="142" viewBox="0 0 920 142" role="img" aria-labelledby="title">
+  <title id="title">HTML, CSS, JavaScript y Python</title>
+  <style>
+    .card { fill: #111c2e; stroke: #32445e; }
+    .label { fill: #f1f5ff; font: 650 27px system-ui, sans-serif; }
+    .line { fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .signal { fill: currentColor; animation: signal 8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .css .signal { animation-delay: -6s; }
+    .js .signal { animation-delay: -4s; }
+    .python .signal { animation-delay: -2s; }
+    @keyframes signal {
+      0%, 25%, 100% { opacity: .46; transform: scaleX(.55); }
+      10% { opacity: 1; transform: scaleX(1); }
+    }
+    @media (prefers-reduced-motion: reduce) { .signal { animation: none; } }
+  </style>
+  <g style="color:#ffad94">
+    <rect class="card" x="1" y="1" width="217" height="140" rx="17"/>
+    <path class="line" d="m98 32-9 9 9 9m23-18 9 9-9 9m-8-24-7 30"/>
+    <text class="label" x="109" y="89" text-anchor="middle">HTML</text>
+    <rect class="signal" x="83" y="108" width="52" height="4" rx="2"/>
+  </g>
+  <g class="css" transform="translate(234)" style="color:#9ac6ff">
+    <rect class="card" x="1" y="1" width="217" height="140" rx="17"/>
+    <path class="line" d="m109 27 19 11-19 11-19-11zm-19 20 19 11 19-11"/>
+    <text class="label" x="109" y="89" text-anchor="middle">CSS</text>
+    <rect class="signal" x="83" y="108" width="52" height="4" rx="2"/>
+  </g>
+  <g class="js" transform="translate(468)" style="color:#f8da89">
+    <rect class="card" x="1" y="1" width="217" height="140" rx="17"/>
+    <path class="line" d="m112 25-16 19h12l-3 14 17-21h-13z"/>
+    <text class="label" x="109" y="89" text-anchor="middle">JavaScript</text>
+    <rect class="signal" x="83" y="108" width="52" height="4" rx="2"/>
+  </g>
+  <g class="python" transform="translate(702)" style="color:#82e9ce">
+    <rect class="card" x="1" y="1" width="215" height="140" rx="17"/>
+    <path class="line" d="M99 36a7 7 0 0 1 7-7h9a7 7 0 0 1 7 7v1a7 7 0 0 1-7 7h-12m18 2a7 7 0 0 1-7 7h-9a7 7 0 0 1-7-7v-1a7 7 0 0 1 7-7h12"/>
+    <text class="label" x="109" y="89" text-anchor="middle">Python</text>
+    <rect class="signal" x="83" y="108" width="52" height="4" rx="2"/>
+  </g>
+</svg>
