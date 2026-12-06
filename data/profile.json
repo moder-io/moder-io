@@ -26,64 +26,6 @@
     "desktop": "Escritorio Linux",
     "other": "Otros proyectos"
   },
-  "stack": [
-    {
-      "tools": [
-        "Rust",
-        "Tauri",
-        "React",
-        "TypeScript"
-      ],
-      "projects": [
-        "nexo-pc",
-        "personal-panel"
-      ],
-      "label": "Escritorio"
-    },
-    {
-      "tools": [
-        "Kotlin",
-        "Jetpack Compose",
-        "Expo",
-        "React Native"
-      ],
-      "projects": [
-        "evo",
-        "nexo"
-      ],
-      "label": "Móvil"
-    },
-    {
-      "tools": [
-        "Python",
-        "Linux",
-        "SSH",
-        "SMB",
-        "WireGuard",
-        "GitHub Actions"
-      ],
-      "projects": [
-        "evo",
-        "nexo",
-        "nexo-pc",
-        "personal-panel"
-      ],
-      "label": "Sistemas y automatización"
-    },
-    {
-      "tools": [
-        "C++",
-        "Arduino",
-        "ESP32-S3",
-        "LVGL",
-        "BLE"
-      ],
-      "projects": [
-        "evo"
-      ],
-      "label": "Sistemas embebidos"
-    }
-  ],
   "listen": [
     "nexo",
     "nexo-pc"

@@ -21,13 +21,7 @@ node --check site/site.js
 python3 -m http.server 8000 --directory dist
 ```
 
-El último comando sirve una vista local en `http://localhost:8000`. La URL canónica del sitio se configura en `data/profile.json`. Para crear un nuevo PNG social del portfolio a partir de su cabecera se puede usar ImageMagick.
-
-```sh
-magick -background none -density 112 assets/branding/banner-dark.svg \
-  -resize 1200x630 -background '#0b111d' -gravity center \
-  -extent 1200x630 -strip -colors 128 PNG8:site/social.png
-```
+El último comando sirve una vista local en `http://localhost:8000`. La URL canónica del sitio se configura en `data/profile.json`.
 
 ## Actualización automática
 

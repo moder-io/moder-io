@@ -63,7 +63,6 @@ def fetch(path, allow_missing=False, paginate=False):
 
 
 def collect(today):
-    account = fetch(f"/users/{LOGIN}")
     public = fetch(f"/users/{LOGIN}/repos?type=owner&per_page=100", paginate=True)
     names = {p["repo"]: i for i, p in enumerate(CONFIG["projects"])}
     public = [
@@ -80,8 +79,7 @@ def collect(today):
         row = {
             "name": name, "branch": repo["default_branch"], "description": repo["description"],
             "language": repo["language"], "archived": repo["archived"], "fork": repo["fork"],
-            "license": (repo["license"] or {}).get("spdx_id"), "stars": repo["stargazers_count"],
-            "forks": repo["forks_count"], "release": None,
+            "license": (repo["license"] or {}).get("spdx_id"), "release": None,
         }
         if not repo["fork"]:
             for language, size in fetch(f"/repos/{LOGIN}/{name}/languages").items():
@@ -115,10 +113,6 @@ def collect(today):
         key = (day.isoformat(), repo, kind)
         activity[key] = activity.get(key, 0) + 1
     return {
-        "followers": account["followers"],
-        "public_repos": account["public_repos"],
-        "stars": sum(p["stars"] for p in projects),
-        "forks": sum(p["forks"] for p in projects),
         "projects": projects,
         "languages": dict(sorted(languages.items(), key=lambda item: (-item[1], item[0]))),
         "weeks": weeks,

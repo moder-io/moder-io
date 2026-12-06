@@ -1,8 +1,4 @@
 {
-  "followers": 0,
-  "public_repos": 5,
-  "stars": 2,
-  "forks": 0,
   "projects": [
     {
       "name": "evo",
@@ -12,8 +8,6 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "stars": 1,
-      "forks": 0,
       "release": {
         "tag": "v1.2.0",
         "date": "2026-12-05",
@@ -28,8 +22,6 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "stars": 1,
-      "forks": 0,
       "release": {
         "tag": "v1.4.0",
         "date": "2026-12-01",
@@ -44,8 +36,6 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "stars": 0,
-      "forks": 0,
       "release": {
         "tag": "v0.2.0",
         "date": "2026-12-06",
@@ -60,8 +50,6 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "stars": 0,
-      "forks": 0,
       "release": {
         "tag": "v0.3.1",
         "date": "2026-12-06",
