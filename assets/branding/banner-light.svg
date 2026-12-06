@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 244" role="img"><title>moder-io · Dispositivos conectados. Herramientas prácticas.</title>
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#465f74" opacity=".16"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="#f0f7f6"/><stop offset="1" stop-color="#f0f7f6" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="918" height="242" rx="22" fill="#f0f7f6" stroke="#465f74" stroke-opacity=".38"/>
+  <rect x="2" y="2" width="916" height="240" rx="21" fill="url(#grid)"/>
+  <rect x="2" y="2" width="710" height="240" rx="21" fill="url(#fade)"/>
+  <path d="M660 69h51l31 52h86m-168 52h51l31-52m86 0 25-35m-25 35 25 35"
+        fill="none" stroke="#006652" stroke-width="2" opacity=".8"/>
+  <g fill="#f0f7f6" stroke="#006652" stroke-width="2">
+    <circle cx="660" cy="69" r="7"/><circle cx="660" cy="173" r="7"/>
+    <circle cx="742" cy="121" r="10"/><circle cx="828" cy="121" r="7"/>
+    <circle cx="853" cy="86" r="5"/><circle cx="853" cy="156" r="5"/>
+  </g>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .cursor { animation: pulse 2s ease-out 2; }
+      @keyframes pulse { 50% { opacity: .25; } }
+    }
+  </style>
+  <rect class="cursor" x="416" y="71" width="13" height="47" rx="3" fill="#006652"/>
+  <text x="46" y="118" fill="#132137" font-size="69" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-weight="700">moder-io</text>
+  <text x="48" y="170" fill="#006652" font-size="23" font-family="system-ui, -apple-system, sans-serif" >Dispositivos conectados. Herramientas prácticas.</text>
+</svg>
