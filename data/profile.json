@@ -4,20 +4,20 @@
   "portfolio": "https://moder-io.github.io/moder-io/",
   "palette": {
     "dark": {
-      "background": "#0b111d",
-      "surface": "#141f30",
-      "ink": "#eef5fc",
-      "muted": "#a9bbce",
-      "accent": "#66e2c4",
-      "secondary": "#a5baff"
+      "background": "#100d18",
+      "surface": "#1c162a",
+      "ink": "#fbf7ff",
+      "muted": "#c3b4d7",
+      "accent": "#c1a8ff",
+      "secondary": "#ffad99"
     },
     "light": {
-      "background": "#f0f7f6",
+      "background": "#faf7ff",
       "surface": "#ffffff",
-      "ink": "#132137",
-      "muted": "#465f74",
-      "accent": "#006652",
-      "secondary": "#324cb0"
+      "ink": "#231834",
+      "muted": "#574967",
+      "accent": "#6035a7",
+      "secondary": "#943e36"
     }
   },
   "topics": {

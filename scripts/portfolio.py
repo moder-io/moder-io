@@ -34,7 +34,7 @@ def layout(title, page, prefix, content, description=DESCRIPTION):
   <meta property="og:description" content="{escape(description)}">
   <meta property="og:url" content="{BASE}{page}">
   <meta property="og:image" content="{BASE}social.png">
-  <meta property="og:image:alt" content="moder-io · Dispositivos conectados. Herramientas prácticas.">
+  <meta property="og:image:alt" content="moder-io · Código que conecta.">
   <link rel="icon" href="{prefix}site-mark.svg" type="image/svg+xml">
   <style>{css}</style>
   <link rel="stylesheet" href="{prefix}style.css">
@@ -43,7 +43,7 @@ def layout(title, page, prefix, content, description=DESCRIPTION):
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
   <header class="top wrap">
-    <a class="brand" href="{prefix or './'}"><span aria-hidden="true">⌁</span> {LOGIN}</a>
+    <a class="brand" href="{prefix or './'}"><img src="{prefix}site-mark.svg" width="36" height="36" alt=""> {LOGIN}</a>
     <nav aria-label="Navegación principal">
       <a href="{prefix}#proyectos">Proyectos</a>
       <a href="{prefix}#actividad">Actividad</a>
@@ -56,6 +56,20 @@ def layout(title, page, prefix, content, description=DESCRIPTION):
 </body>
 </html>
 """
+
+
+PROJECT_SYMBOLS = {
+    "evo": '<rect x="17" y="13" width="30" height="38" rx="9"/><path d="M24 13V6h16v7m-16 38v7h16v-7m-17-20h6l4-6 4 9 2-3h4"/>',
+    "nexo": '<rect x="20" y="6" width="24" height="52" rx="6"/><path d="m25 24 6 6-6 6m8 0h6M29 12h6m-5 40h4"/>',
+    "nexo-pc": '<rect x="8" y="12" width="48" height="33" rx="5"/><path d="m16 21 7 6-7 6m11 1h9m-4 11v9m-10 0h20"/>',
+    "personal-panel": '<rect x="8" y="12" width="48" height="40" rx="5"/><path d="M8 22h48M28 22v30m7-12 5-7 5 4 5-7M15 31h6m-6 7h6"/>',
+}
+
+
+def project_art(name, fallback):
+    if symbol := PROJECT_SYMBOLS.get(name):
+        return f'<svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{symbol}</svg>'
+    return f'<span aria-hidden="true">{escape(fallback)}</span>'
 
 
 def project_card(project, editorial):
@@ -74,11 +88,14 @@ def project_card(project, editorial):
     search = " ".join((title, summary, category, *stack))
     return f"""<li class="project" data-category="{escape(category)}" data-search="{escape(search)}"
                    data-stack="{escape('|'.join(stack))}">
-  <div class="project-top"><span class="mark" aria-hidden="true">{escape(mark)}</span>
-    <span class="version">{escape(version)}</span></div>
-  <h3><a href="proyectos/{quote(name, safe='')}/">{escape(title)}</a></h3>
-  <p>{escape(summary)}</p>
-  <ul class="tags">{tags}</ul>
+  <div class="project-body">
+    <div class="project-meta"><span>{escape(CONFIG["topics"][category])}</span>
+      {f'<span class="version">{escape(version)}</span>' if version else ''}</div>
+    <h3><a href="proyectos/{quote(name, safe='')}/">{escape(title)} <span aria-hidden="true">↗</span></a></h3>
+    <p>{escape(summary)}</p>
+    <ul class="tags">{tags}</ul>
+  </div>
+  <div class="project-art" aria-hidden="true">{project_art(name, mark)}</div>
 </li>"""
 
 
@@ -126,22 +143,13 @@ def overview(snapshot, projects):
     )
     return f"""
 <section class="hero" aria-labelledby="portada">
-  <div>
-    <h1 id="portada">Del dispositivo<br>al escritorio<span>.</span></h1>
-    <p>Construyo prototipos conectados y herramientas para gestionar servidores y equipos Linux.</p>
-    <a class="button" href="#proyectos">Explorar proyectos <span aria-hidden="true">↘</span></a>
+  <div class="hero-content">
+    <h1 id="portada">Código que<br><span>conecta.</span></h1>
+    <p>Construyo herramientas para servidores y escritorios Linux, y prototipos que conectan hardware con Android y el PC.</p>
+    <a class="button" href="#proyectos">Explorar proyectos <span aria-hidden="true">↓</span></a>
   </div>
   <div class="hero-art" aria-hidden="true">
-    <svg viewBox="0 0 400 320" fill="none">
-      <path d="M66 70h58l74 90h91m-223 90h58l74-90m91 0 46-65m-46 65 46 65" stroke="currentColor" stroke-width="2"/>
-      <circle cx="198" cy="160" r="44" stroke="currentColor" opacity=".22"/>
-      <circle cx="198" cy="160" r="32" stroke="currentColor" opacity=".4"/>
-      <g stroke="currentColor" stroke-width="2">
-        <circle cx="66" cy="70" r="12"/><circle cx="66" cy="250" r="12"/>
-        <circle cx="198" cy="160" r="15"/><circle cx="289" cy="160" r="10"/>
-        <circle cx="335" cy="95" r="7"/><circle cx="335" cy="225" r="7"/>
-      </g>
-    </svg>
+    <img src="hero.svg" width="640" height="510" alt="">
   </div>
 </section>
 <section id="proyectos" aria-labelledby="titulo-proyectos">
@@ -152,7 +160,7 @@ def overview(snapshot, projects):
     <label>Categoría<select id="category"><option value="">Todas</option>{options}</select></label>
     <label>Tecnología<select id="technology"><option value="">Todas</option>{stack_options}</select></label>
   </div>
-  <ul class="projects">{cards}</ul>
+  <ul class="projects" aria-label="Catálogo de proyectos">{cards}</ul>
   <p id="no-results" hidden>No hay proyectos con esos filtros.</p>
   {relation(projects)}
 </section>
@@ -215,13 +223,14 @@ def detail(project, editorial):
   <div class="detail-links"><a class="button" href="{project_url(project)}">Ver código ↗</a>{docs_link}</div>
   <p>{details}</p>
   {license_panel}
+  <div class="detail-art" aria-hidden="true">{project_art(project["name"], editorial.get("mark", name[:2]))}</div>
 </section>
 <div class="bento">{flow_panel}{release_panel}</div>
 """
 
 
 def build_site(target, generated, snapshot, projects):
-    for name in ("style.css", "site.js", "site-mark.svg", "social.png"):
+    for name in ("style.css", "site.js", "site-mark.svg", "hero.svg", "social.png"):
         target.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(ROOT / "site" / name, target / name)
     for palette in CONFIG["palette"]:
