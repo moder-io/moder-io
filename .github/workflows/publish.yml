@@ -42,6 +42,7 @@ jobs:
           echo "base=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           if [[ "$EVENT" != push && -n $(git status --porcelain -- README.md data/snapshot.json metrics assets/branding) ]]; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
+            git add --intent-to-add -- README.md data/snapshot.json metrics assets/branding
             git diff --binary -- README.md data/snapshot.json metrics assets/branding > refresh.patch
           else
             echo "changed=false" >> "$GITHUB_OUTPUT"
