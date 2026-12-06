@@ -96,10 +96,16 @@
     },
     {
       "start": "2026-11-30",
-      "count": 36
+      "count": 37
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-06",
+      "repo": "moder-io/personal-panel",
+      "kind": "pull_request",
+      "count": 2
+    },
     {
       "date": "2026-12-06",
       "repo": "moder-io/nexo-pc",
@@ -115,12 +121,6 @@
     {
       "date": "2026-12-06",
       "repo": "moder-io/nexo",
-      "kind": "pull_request",
-      "count": 1
-    },
-    {
-      "date": "2026-12-06",
-      "repo": "moder-io/personal-panel",
       "kind": "pull_request",
       "count": 1
     },
