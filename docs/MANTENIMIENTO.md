@@ -21,13 +21,7 @@ node --check site/site.js
 python3 -m http.server 8000 --directory dist
 ```
 
-El último comando sirve una vista local en `http://localhost:8000`. La URL canónica del sitio se configura en `data/profile.json`. Para crear un nuevo PNG social del portfolio a partir de su cabecera se puede usar ImageMagick.
-
-```sh
-magick -background none -density 112 assets/branding/banner-dark.svg \
-  -resize 1200x630 -background '#0b111d' -gravity center \
-  -extent 1200x630 -strip -colors 128 PNG8:site/social.png
-```
+El último comando sirve una vista local en `http://localhost:8000`. La URL canónica del sitio se configura en `data/profile.json`.
 
 ## Actualización automática
 
@@ -44,3 +38,11 @@ El gráfico usa eventos públicos REST de las últimas cuatro semanas UTC para l
 ## Recuperación
 
 El estado inicial del repositorio de perfil corresponde a `fc4c6eaa2048d934438607bbc76fa6413570d247`. Para recuperar cambios publicados mediante una PR, crea una rama desde `master` y revierte el commit de fusión con `git revert -m 1 SHA_DE_FUSION`. Si hubo actualizaciones automáticas posteriores, resuelve los conflictos conservando la versión que debas restaurar. Previsualiza el cambio y publícalo mediante otra PR. Si también quieres retirar el sitio, despublica Pages en los ajustes del repositorio.
+
+## Iconos y tarjetas del perfil
+
+Las insignias locales de `assets/stack/` utilizan formas de [Simple Icons 16.40.0](https://github.com/simple-icons/simple-icons/tree/16.40.0). Las de SSH, SMB y Cargo usan símbolos de terminal, carpeta y paquete creados para el perfil. React y React Native comparten el átomo de React. El icono de ESP32-S3 usa el distintivo de Espressif.
+
+Atribuciones específicas de Simple Icons. [Rust](https://www.rust-lang.org/policies/media-guide) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [JavaScript](https://github.com/voodootikigod/logo.js) ([MIT](https://opensource.org/license/mit)), [Git](https://git-scm.com/about/logos) ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)) y [Tauri](https://github.com/tauri-apps/tauri-docs/blob/b1cdfa9d7c6d0b17dae60a90266ddced40a7b384/static/img/tauri.svg) ([CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)).
+
+El resumen y la distribución de lenguajes proceden de [GPRM](https://gprm.itsvg.in/). La racha usa [GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats) y los trofeos, un espejo documentado de [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy). El gráfico semanal se genera localmente. Los logros de GitHub enlazan a la insignia pública de la cuenta.

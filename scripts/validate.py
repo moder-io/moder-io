@@ -93,8 +93,9 @@ def main():
                 assert value[1:] in headings, f"Invalid README anchor {value}"
             else:
                 check_url(value, readme, site, {}, external)
-                if image and value.endswith(".svg"):
-                    ET.parse(ROOT / value)
+                image_url = urlsplit(value)
+                if not image_url.scheme and image_url.path.endswith(".svg"):
+                    ET.parse(ROOT / unquote(image_url.path))
         pages = {path: Page(path) for path in site.rglob("*.html")}
         assert len(pages) == len(projects) + 2
         for path, page in pages.items():
