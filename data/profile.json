@@ -1,0 +1,173 @@
+{
+  "login": "moder-io",
+  "url": "https://github.com/moder-io",
+  "portfolio": "https://moder-io.github.io/moder-io/",
+  "palette": {
+    "dark": {
+      "background": "#0b111d",
+      "surface": "#141f30",
+      "ink": "#eef5fc",
+      "muted": "#a9bbce",
+      "accent": "#66e2c4",
+      "secondary": "#a5baff"
+    },
+    "light": {
+      "background": "#f0f7f6",
+      "surface": "#ffffff",
+      "ink": "#132137",
+      "muted": "#465f74",
+      "accent": "#006652",
+      "secondary": "#324cb0"
+    }
+  },
+  "topics": {
+    "device": "Dispositivos conectados",
+    "server": "Administración de servidores",
+    "desktop": "Escritorio Linux",
+    "other": "Otros proyectos"
+  },
+  "stack": [
+    {
+      "tools": [
+        "Rust",
+        "Tauri",
+        "React",
+        "TypeScript"
+      ],
+      "projects": [
+        "nexo-pc",
+        "personal-panel"
+      ],
+      "label": "Escritorio"
+    },
+    {
+      "tools": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Expo",
+        "React Native"
+      ],
+      "projects": [
+        "evo",
+        "nexo"
+      ],
+      "label": "Móvil"
+    },
+    {
+      "tools": [
+        "Python",
+        "Linux",
+        "SSH",
+        "SMB",
+        "WireGuard",
+        "GitHub Actions"
+      ],
+      "projects": [
+        "evo",
+        "nexo",
+        "nexo-pc",
+        "personal-panel"
+      ],
+      "label": "Sistemas y automatización"
+    },
+    {
+      "tools": [
+        "C++",
+        "Arduino",
+        "ESP32-S3",
+        "LVGL",
+        "BLE"
+      ],
+      "projects": [
+        "evo"
+      ],
+      "label": "Sistemas embebidos"
+    }
+  ],
+  "listen": [
+    "nexo",
+    "nexo-pc"
+  ],
+  "projects": [
+    {
+      "repo": "evo",
+      "label": "EVO OS",
+      "category": "device",
+      "mark": "EV",
+      "stack": [
+        "ESP32-S3",
+        "C++",
+        "Kotlin",
+        "Python"
+      ],
+      "docs": "docs",
+      "summary": "Un reloj conectado a Android, al escritorio y a un servidor local de monitorización.",
+      "detail": "La aplicación Android configura el reloj ESP32-S3 por Bluetooth Low Energy. Los agentes de escritorio y el servidor local intercambian telemetría y controles por la red local.",
+      "flow": [
+        "ESP32-S3",
+        "Android / BLE",
+        "Escritorio + servidor LAN"
+      ]
+    },
+    {
+      "repo": "nexo",
+      "label": "Nexo",
+      "category": "server",
+      "mark": "NX",
+      "stack": [
+        "TypeScript",
+        "Expo",
+        "React Native",
+        "Kotlin",
+        "Python"
+      ],
+      "docs": "docs",
+      "summary": "Aplicación Android para administrar servicios autoalojados desde el móvil.",
+      "detail": "Reúne la gestión de SSH, SMB, Pi-hole y WireGuard en una interfaz móvil. Expo y React Native construyen la interfaz, con componentes Kotlin y Python para tareas específicas.",
+      "flow": [
+        "Android / Expo",
+        "Módulo Kotlin",
+        "Servicios autoalojados"
+      ]
+    },
+    {
+      "repo": "nexo-pc",
+      "label": "Nexo PC",
+      "category": "server",
+      "mark": "PC",
+      "stack": [
+        "Rust",
+        "Tauri",
+        "React",
+        "TypeScript"
+      ],
+      "summary": "Herramienta complementaria de escritorio para administrar servidores desde Fedora.",
+      "detail": "La aplicación Tauri conecta una interfaz React con comandos Rust para integraciones como OpenSSH, SMB, Pi-hole y WireGuard.",
+      "flow": [
+        "Interfaz React",
+        "Tauri / Rust",
+        "Servicios autoalojados"
+      ]
+    },
+    {
+      "repo": "personal-panel",
+      "label": "Personal Panel",
+      "category": "desktop",
+      "mark": "PP",
+      "stack": [
+        "Rust",
+        "Tauri",
+        "React",
+        "TypeScript"
+      ],
+      "docs_file": "FEATURES.md",
+      "summary": "Panel local de Linux para métricas, controles del sistema y herramientas de uso diario.",
+      "detail": "El escritorio reúne información de rendimiento, controles del sistema, notas, tareas, accesos directos y una terminal basada en un pseudoterminal.",
+      "flow": [
+        "Panel React",
+        "Tauri / Rust",
+        "Sistema Linux local"
+      ]
+    }
+  ]
+}
