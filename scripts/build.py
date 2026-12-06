@@ -98,6 +98,14 @@ def chart(weeks, colors):
     return svg(720, 194, caption, "".join(body))
 
 
+def chart_description(weeks):
+    counts = (
+        f'{week["start"][8:10]}/{week["start"][5:7]} ({week["count"]})'
+        for week in weeks
+    )
+    return "Eventos públicos por semana UTC, con fecha de inicio y recuento. " + ", ".join(counts)
+
+
 def picture(dark, light, alt, width):
     return (
         "<picture>\n"
@@ -180,7 +188,7 @@ def readme(snapshot, projects):
         "projects": "\n\n".join(blocks), "relationship": relationship.strip(), "stack": "\n".join(stack),
         "profile": PROFILE, "portfolio": BASE,
         "activity": "\n\n".join([
-            values, picture("metrics/activity-dark.svg", "metrics/activity-light.svg", "Eventos públicos de GitHub por semana", 720),
+            values, picture("metrics/activity-dark.svg", "metrics/activity-light.svg", chart_description(snapshot["weeks"]), 720),
             "El gráfico cuenta eventos públicos de push, pull requests, revisiones, issues y releases devueltos por GitHub para los proyectos del catálogo y Study Hub. La semana en curso puede estar incompleta.",
         ]),
     }

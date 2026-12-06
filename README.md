@@ -78,7 +78,7 @@ Defino qué debe hacer la primera versión, construyo lo necesario para probarla
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="metrics/activity-dark.svg">
-  <img src="metrics/activity-light.svg" alt="Eventos públicos de GitHub por semana" width="720">
+  <img src="metrics/activity-light.svg" alt="Eventos públicos por semana UTC, con fecha de inicio y recuento. 09/11 (0), 16/11 (0), 23/11 (13), 30/11 (37)" width="720">
 </picture>
 
 El gráfico cuenta eventos públicos de push, pull requests, revisiones, issues y releases devueltos por GitHub para los proyectos del catálogo y Study Hub. La semana en curso puede estar incompleta.
