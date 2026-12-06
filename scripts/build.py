@@ -31,8 +31,7 @@ def svg_text(x, y, text, color, size, style=BODY_STYLE, **attributes):
     return f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}" {style} {extra}>{escape(str(text))}</text>'
 
 
-def chart(weeks, colors, width=720):
-    caption = "Eventos públicos de proyectos · 4 semanas UTC"
+def chart(weeks, colors, width=720, caption="Eventos públicos de proyectos · 4 semanas UTC"):
     accent, muted = colors["accent"], colors["muted"]
     slot = (width - 48) / len(weeks)
     bar = round(slot * 4 / 7)
@@ -87,7 +86,9 @@ def generate(snapshot, output):
     readme_palette = {
         "surface": "#171226", "ink": "#e3d1ff", "muted": "#c9bbdb", "accent": "#b88aff",
     }
-    write(output / "metrics/readme-activity.svg", chart(snapshot["weeks"], readme_palette, width=495))
+    write(output / "metrics/readme-activity.svg", chart(
+        snapshot["weeks"], readme_palette, width=495, caption="Actividad pública · 4 semanas UTC",
+    ))
     return projects
 
 

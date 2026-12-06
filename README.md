@@ -41,7 +41,7 @@ Soy **moder-io**. Construyo herramientas para administrar servidores y escritori
 ### Contribuciones y rachas
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=moder-io&amp;locale=es&amp;date_format=j+M+Y&amp;hide_border=true&amp;background=171226&amp;stroke=52416F&amp;ring=B88AFF&amp;fire=FFAD99&amp;currStreakNum=F5EFFF&amp;sideNums=F5EFFF&amp;currStreakLabel=E3D1FF&amp;sideLabels=E3D1FF&amp;dates=C9BBDB" alt="Contribuciones totales, racha actual y racha más larga" width="495">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=moder-io&amp;locale=es&amp;date_format=j%2Fn%2FY&amp;hide_border=true&amp;disable_animations=true&amp;background=171226&amp;stroke=52416F&amp;ring=B88AFF&amp;fire=FFAD99&amp;currStreakNum=F5EFFF&amp;sideNums=F5EFFF&amp;currStreakLabel=E3D1FF&amp;sideLabels=E3D1FF&amp;dates=C9BBDB" alt="Contribuciones totales, racha actual y racha más larga" width="495">
 </p>
 
 <p align="center">
