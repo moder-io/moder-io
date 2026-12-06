@@ -34,7 +34,7 @@ class Page(HTMLParser):
             if values.get(attribute):
                 self.urls.append(values[attribute])
         if tag == "img":
-            assert values.get("alt"), "Image missing alternative text"
+            assert "alt" in values, "Image missing alternative text attribute"
 
 
 def check_url(value, source, site, pages, external):
@@ -86,16 +86,16 @@ def main():
             re.sub(r"[^\w-]", "", title.lower().replace(" ", "-"))
             for title in re.findall(r"^#+ (.+)$", body, re.M)
         }
-        references = re.findall(r'\]\(([^ )]+)\)|(?:srcset|src)="([^"]+)"', body)
-        for markdown, image in references:
-            value = markdown or unescape(image)
+        references = re.findall(r'\]\(([^ )]+)\)|(?:srcset|src|href)="([^"]+)"', body)
+        for markdown, attribute in references:
+            value = markdown or unescape(attribute)
             if value.startswith("#"):
                 assert value[1:] in headings, f"Invalid README anchor {value}"
             else:
                 check_url(value, readme, site, {}, external)
-                image_url = urlsplit(value)
-                if not image_url.scheme and image_url.path.endswith(".svg"):
-                    ET.parse(ROOT / unquote(image_url.path))
+                url = urlsplit(value)
+                if not url.scheme and url.path.endswith(".svg"):
+                    ET.parse(ROOT / unquote(url.path))
         pages = {path: Page(path) for path in site.rglob("*.html")}
         assert len(pages) == len(projects) + 2
         for path, page in pages.items():
