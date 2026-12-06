@@ -2,7 +2,7 @@
 
 ## Fuentes de contenido
 
-- Edita `templates/README.md` para cambiar el texto de presentación.
+- Edita `README.md` para cambiar la presentación o el stack del perfil. Las tarjetas de estadísticas proceden de GPRM y la actualización del portfolio no reescribe el README.
 - Edita `data/profile.json` para ajustar selección, paleta, categorías y fichas. El portfolio comparte esa configuración.
 - `data/snapshot.json` guarda una instantánea del catálogo público. El catálogo incorpora nuevos repositorios públicos propios y usa fichas personalizadas para los proyectos definidos en la configuración.
 - `site/` contiene el estilo, los filtros, el icono y la vista previa social. Si cambia el branding, actualiza también `site/social.png`.
@@ -21,7 +21,7 @@ node --check site/site.js
 python3 -m http.server 8000 --directory dist
 ```
 
-El último comando sirve una vista local en `http://localhost:8000`. La URL canónica del sitio se configura en `data/profile.json`. En el README los gráficos seleccionan variante con `picture`. Para crear un nuevo PNG social a partir de la cabecera se puede usar ImageMagick.
+El último comando sirve una vista local en `http://localhost:8000`. La URL canónica del sitio se configura en `data/profile.json`. Para crear un nuevo PNG social del portfolio a partir de su cabecera se puede usar ImageMagick.
 
 ```sh
 magick -background none -density 112 assets/branding/banner-dark.svg \

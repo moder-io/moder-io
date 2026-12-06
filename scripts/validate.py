@@ -1,6 +1,7 @@
 """Verify deterministic builds, document links, SVGs and portfolio routes."""
 import argparse
 from datetime import date
+from html import unescape
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -78,7 +79,7 @@ def main():
             assert actual.read_bytes() == (ROOT / actual.relative_to(generated)).read_bytes(), f"Stale {actual.name}"
             if actual.suffix == ".svg":
                 ET.parse(actual)
-        readme = generated / "README.md"
+        readme = ROOT / "README.md"
         body = readme.read_text(encoding="utf-8")
         assert "{{" not in body and len(re.findall(r"^# ", body, re.M)) == 1
         headings = {
@@ -87,11 +88,13 @@ def main():
         }
         references = re.findall(r'\]\(([^ )]+)\)|(?:srcset|src)="([^"]+)"', body)
         for markdown, image in references:
-            value = markdown or image
+            value = markdown or unescape(image)
             if value.startswith("#"):
                 assert value[1:] in headings, f"Invalid README anchor {value}"
             else:
                 check_url(value, readme, site, {}, external)
+                if image and value.endswith(".svg"):
+                    ET.parse(ROOT / value)
         pages = {path: Page(path) for path in site.rglob("*.html")}
         assert len(pages) == len(projects) + 2
         for path, page in pages.items():
@@ -105,7 +108,7 @@ def main():
             with urlopen(Request(url, headers={"User-Agent": "moder-io-link-check"}), timeout=20) as response:
                 assert response.status == 200, url
         print(f"Checked {len(external)} external URLs.")
-    print(f"Validated generated README, SVG assets and {len(pages)} portfolio pages.")
+    print(f"Validated README, SVG assets and {len(pages)} portfolio pages.")
 
 
 if __name__ == "__main__":
