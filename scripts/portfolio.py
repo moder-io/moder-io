@@ -3,7 +3,7 @@ from html import escape
 import shutil
 from urllib.parse import quote
 
-from build import BASE, CONFIG, LOGIN, PROFILE, ROOT, docs_url, project_url, release_url, write
+from build import BASE, CONFIG, LOGIN, PROFILE, ROOT, chart_description, docs_url, project_url, release_url, write
 
 DESCRIPTION = "Proyectos de moder-io sobre dispositivos conectados, servidores y escritorio Linux."
 EVENTS = {
@@ -117,11 +117,12 @@ def overview(snapshot, projects):
         f'aria-label="{escape(language)}"></meter><span>{count / size:.1%}</span></li>'
         for language, count in list(snapshot["languages"].items())[:6]
     )
+    graph_alt = escape(chart_description(snapshot["weeks"]))
     graph = (
         '<img class="chart-dark" src="metrics/activity-dark.svg" width="720" height="194" '
-        'alt="Eventos públicos de GitHub por semana" loading="lazy">'
+        f'alt="{graph_alt}" loading="lazy">'
         '<img class="chart-light" src="metrics/activity-light.svg" width="720" height="194" '
-        'alt="Eventos públicos de GitHub por semana" loading="lazy">'
+        f'alt="{graph_alt}" loading="lazy">'
     )
     return f"""
 <section class="hero" aria-labelledby="portada">
