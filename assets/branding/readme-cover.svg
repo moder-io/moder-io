@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title description">
+  <title id="title">moder-io · Código que conecta</title>
+  <desc id="description">Portada en violeta y coral con una figura geométrica tridimensional sobre una retícula.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#110e21"/>
+      <stop offset="1" stop-color="#20143a"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#e5d7ff"/>
+      <stop offset="1" stop-color="#9364ff"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#ffad99"/>
+      <stop offset="1" stop-color="#ff576d"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#c1a8ff" stroke-opacity=".16"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="998" height="318" rx="26"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <path d="M0 0h1000v320H0z" fill="url(#background)"/>
+    <path d="M610 0h390v320H525z" fill="url(#grid)"/>
+    <path d="M619 0 533 320M629 0l-86 320" stroke="#c1a8ff" stroke-opacity=".23"/>
+    <path d="M680 276h270M690 44h260M820 25v270" fill="none" stroke="#c1a8ff" stroke-opacity=".26" stroke-dasharray="4 6"/>
+    <ellipse cx="820" cy="160" rx="141" ry="81" transform="rotate(-25 820 160)" fill="none" stroke="#cab4ff" stroke-opacity=".5"/>
+    <ellipse cx="820" cy="160" rx="141" ry="81" transform="rotate(25 820 160)" fill="none" stroke="#ff9d90" stroke-opacity=".48"/>
+    <path d="m820 58 89 50-89 51-89-51z" fill="url(#top)"/>
+    <path d="m731 108 89 51v104l-89-50z" fill="#7042dd"/>
+    <path d="m820 159 89-51v105l-89 50z" fill="url(#side)"/>
+    <path d="m820 58 89 50v105l-89 50-89-50V108zm0 101v104m-89-155 89 51 89-51" fill="none" stroke="#f4eaff" stroke-opacity=".68" stroke-linejoin="round"/>
+    <path d="m766 123 54-31 54 31m-54 70 53-30m-53 53 53-30m-124-22 49 28m-49-9 49 28" fill="none" stroke="#f7eaff" stroke-opacity=".55" stroke-width="2"/>
+    <circle cx="689" cy="206" r="5" fill="#e1cbff"/>
+    <circle cx="948" cy="111" r="5" fill="#ff9d90"/>
+    <path d="M46 0h118v6H46z" fill="#ff9d90"/>
+    <path d="M53 238h48v5H53z" fill="#ff9d90"/>
+    <path d="M109 238h19v5h-19z" fill="#a880ff"/>
+
+    <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+      <text x="50" y="147" fill="#faf6ff" font-size="113" font-weight="850" letter-spacing="-8">moder-io</text>
+      <text x="55" y="202" fill="#e3d1ff" font-size="31" font-weight="620" letter-spacing=".1">Código que conecta.</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="998" height="318" rx="26" fill="none" stroke="#ad8efb" stroke-opacity=".55"/>
+</svg>
