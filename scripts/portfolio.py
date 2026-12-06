@@ -107,7 +107,7 @@ def overview(snapshot, projects):
     items = "".join(
         f'<li><time datetime="{row["date"]}">{row["date"][8:10]}/{row["date"][5:7]}</time>'
         f'<span>{EVENTS[row["kind"]]} · {row["count"]}</span>'
-        f'<a href="https://github.com/{row["repo"]}">{row["repo"]}</a></li>' 
+        f'<a href="https://github.com/{row["repo"]}">{row["repo"]}</a></li>'
         for row in snapshot["activity"]
     )
     activity_list = f'<ul class="activity-list">{items}</ul>' if items else "<p>No hay eventos recientes disponibles.</p>"
