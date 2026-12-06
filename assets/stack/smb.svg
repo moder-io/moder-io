@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="31" viewBox="0 0 64 31" role="img" aria-label="SMB">
+  <title>SMB</title>
+  <rect x=".5" y=".5" width="63" height="30" rx="8" fill="#171226" stroke="#624e82"/>
+  <rect x="5" y="5" width="21" height="21" rx="5" fill="#f3edff"/>
+  <g transform="translate(8 8) scale(.625)"><g fill="none" stroke="#5737a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19V7h7l3 3h8v9zM3 9V5h6l3 3h8v2"/></g></g>
+  <text x="32" y="20" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="650" fill="#f5efff">SMB</text>
+</svg>

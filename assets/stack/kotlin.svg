@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="87" height="31" viewBox="0 0 87 31" role="img" aria-label="Kotlin">
+  <title>Kotlin</title>
+  <rect x=".5" y=".5" width="86" height="30" rx="8" fill="#171226" stroke="#624e82"/>
+  <rect x="5" y="5" width="21" height="21" rx="5" fill="#f3edff"/>
+  <g transform="translate(8 8) scale(.625)"><path fill="#7F52FF" d="M24 24H0V0h24L12 12Z"/></g>
+  <text x="32" y="20" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="650" fill="#f5efff">Kotlin</text>
+</svg>

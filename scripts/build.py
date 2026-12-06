@@ -31,24 +31,26 @@ def svg_text(x, y, text, color, size, style=BODY_STYLE, **attributes):
     return f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}" {style} {extra}>{escape(str(text))}</text>'
 
 
-def chart(weeks, colors):
+def chart(weeks, colors, width=720):
     caption = "Eventos públicos de proyectos · 4 semanas UTC"
     accent, muted = colors["accent"], colors["muted"]
+    slot = (width - 48) / len(weeks)
+    bar = round(slot * 4 / 7)
     body = [
-        f'<rect width="720" height="194" rx="16" fill="{colors["surface"]}"/>',
+        f'<rect width="{width}" height="194" rx="16" fill="{colors["surface"]}"/>',
         svg_text(24, 34, caption, colors["ink"], 20, font_weight="700"),
-        '<path d="M24 144h672" stroke="' + muted + '" opacity=".4"/>',
+        f'<path d="M24 144h{width - 48}" stroke="{muted}" opacity=".4"/>',
     ]
     peak = max(1, *(week["count"] for week in weeks))
     for index, week in enumerate(weeks):
-        x = 25 + index * 168
+        x = 25 + round(index * slot)
         count = week["count"]
         height = max(2, round(count * 70 / peak))
-        body.append(f'<rect x="{x}" y="{144 - height}" width="96" height="{height}" rx="5" fill="{accent}" opacity="{1 if count else .35}"/>')
+        body.append(f'<rect x="{x}" y="{144 - height}" width="{bar}" height="{height}" rx="5" fill="{accent}" opacity="{1 if count else .35}"/>')
         if count:
-            body.append(svg_text(x + 48, 137 - height, count, colors["ink"], 13, CODE_STYLE, text_anchor="middle"))
+            body.append(svg_text(x + bar // 2, 137 - height, count, colors["ink"], 13, CODE_STYLE, text_anchor="middle"))
         body.append(svg_text(x, 169, week["start"][5:], muted, 13, CODE_STYLE))
-    return svg(720, 194, caption, "".join(body))
+    return svg(width, 194, caption, "".join(body))
 
 
 def chart_description(weeks):
@@ -82,6 +84,10 @@ def generate(snapshot, output):
     projects = [(project, configured.get(project["name"], {})) for project in snapshot["projects"]]
     for color, palette in CONFIG["palette"].items():
         write(output / f"metrics/activity-{color}.svg", chart(snapshot["weeks"], palette))
+    readme_palette = {
+        "surface": "#171226", "ink": "#e3d1ff", "muted": "#c9bbdb", "accent": "#b88aff",
+    }
+    write(output / "metrics/readme-activity.svg", chart(snapshot["weeks"], readme_palette, width=495))
     return projects
 
 
