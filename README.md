@@ -4,6 +4,8 @@
 
 Soy **moder-io**. Construyo herramientas para administrar servidores y escritorios Linux, y prototipos que conectan hardware con Android y el PC. Me gusta llevar una idea a una primera versión usable y pulirla probándola.
 
+https://moder-io.github.io/moder-io/
+
 ## Stack
 
 **Lenguajes**
