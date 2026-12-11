@@ -9,9 +9,9 @@
       "fork": false,
       "license": "Apache-2.0",
       "release": {
-        "tag": "v1.2.0",
-        "date": "2026-12-05",
-        "downloads": 11
+        "tag": "v1.3.0",
+        "date": "2026-12-11",
+        "downloads": 12
       }
     },
     {
@@ -25,7 +25,7 @@
       "release": {
         "tag": "v1.4.2",
         "date": "2026-12-08",
-        "downloads": 6
+        "downloads": 8
       }
     },
     {
@@ -37,9 +37,9 @@
       "fork": false,
       "license": "MIT",
       "release": {
-        "tag": "v0.2.1",
-        "date": "2026-12-08",
-        "downloads": 1
+        "tag": "v1.0.0",
+        "date": "2026-12-10",
+        "downloads": 0
       }
     },
     {
@@ -51,18 +51,18 @@
       "fork": false,
       "license": "MIT",
       "release": {
-        "tag": "v0.3.1",
-        "date": "2026-12-06",
-        "downloads": 7
+        "tag": "v1.0.0",
+        "date": "2026-12-09",
+        "downloads": 8
       }
     }
   ],
   "languages": {
-    "TypeScript": 226603,
-    "Python": 182565,
-    "Rust": 158245,
+    "TypeScript": 235761,
+    "Python": 190297,
+    "Rust": 159855,
     "Kotlin": 99495,
-    "CSS": 27305,
+    "CSS": 28186,
     "JavaScript": 15760,
     "PowerShell": 7536,
     "C": 4476,
@@ -84,69 +84,69 @@
     },
     {
       "start": "2026-12-07",
-      "count": 4
+      "count": 14
     }
   ],
   "activity": [
     {
-      "date": "2026-12-08",
-      "repo": "moder-io/nexo",
+      "date": "2026-12-11",
+      "repo": "moder-io/evo",
+      "kind": "release",
+      "count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "repo": "moder-io/nexo-pc",
       "kind": "push",
       "count": 1
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "repo": "moder-io/nexo-pc",
       "kind": "release",
       "count": 1
     },
     {
-      "date": "2026-12-07",
-      "repo": "moder-io/nexo",
-      "kind": "push",
-      "count": 1
-    },
-    {
-      "date": "2026-12-06",
-      "repo": "moder-io/nexo",
-      "kind": "push",
-      "count": 1
-    },
-    {
-      "date": "2026-12-07",
-      "repo": "moder-io/nexo",
-      "kind": "release",
-      "count": 1
-    },
-    {
-      "date": "2026-12-05",
+      "date": "2026-12-09",
       "repo": "moder-io/personal-panel",
       "kind": "push",
       "count": 1
     },
     {
-      "date": "2026-12-06",
+      "date": "2026-12-08",
+      "repo": "moder-io/personal-panel",
+      "kind": "push",
+      "count": 1
+    },
+    {
+      "date": "2026-12-08",
       "repo": "moder-io/evo",
       "kind": "push",
-      "count": 2
-    },
-    {
-      "date": "2026-12-06",
-      "repo": "moder-io/nexo-pc",
-      "kind": "push",
       "count": 1
     },
     {
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "repo": "moder-io/nexo",
-      "kind": "pull_request",
+      "kind": "push",
+      "count": 3
+    },
+    {
+      "date": "2026-12-08",
+      "repo": "moder-io/nexo-pc",
+      "kind": "push",
       "count": 2
     },
     {
-      "date": "2026-12-06",
-      "repo": "moder-io/personal-panel",
-      "kind": "pull_request",
-      "count": 2
+      "date": "2026-12-08",
+      "repo": "moder-io/nexo-pc",
+      "kind": "release",
+      "count": 1
+    },
+    {
+      "date": "2026-12-07",
+      "repo": "moder-io/nexo",
+      "kind": "push",
+      "count": 1
     }
   ]
 }
