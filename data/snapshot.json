@@ -37,43 +37,52 @@
       "fork": false,
       "license": "MIT",
       "release": {
-        "tag": "v1.0.0",
-        "date": "2026-12-10",
-        "downloads": 0
+        "tag": "v1.2.0",
+        "date": "2026-12-13",
+        "downloads": 2
       }
     },
     {
       "name": "personal-panel",
       "branch": "main",
-      "description": "Panel de escritorio Linux para métricas, controles del sistema, terminal y organización personal sin conexión.",
+      "description": "Panel de escritorio Linux y Android para métricas, controles del sistema, terminal y organización personal sin conexión.",
       "language": "Rust",
       "archived": false,
       "fork": false,
       "license": "MIT",
       "release": {
-        "tag": "v1.0.0",
-        "date": "2026-12-09",
-        "downloads": 8
+        "tag": "v1.3.0",
+        "date": "2026-12-15",
+        "downloads": 20
       }
+    },
+    {
+      "name": "nexo-ai",
+      "branch": "main",
+      "description": "NEXO AI · Asistente personal en español con IA configurable, monitorización de servidores y automatizaciones. FastAPI, React y pgvector.",
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "license": "MIT",
+      "release": null
     }
   ],
   "languages": {
-    "TypeScript": 235761,
-    "Python": 190297,
-    "Rust": 159855,
+    "TypeScript": 286782,
+    "Python": 268569,
+    "Rust": 165883,
     "Kotlin": 99495,
-    "CSS": 28186,
-    "JavaScript": 15760,
-    "PowerShell": 7536,
+    "Java": 40571,
+    "CSS": 38510,
+    "JavaScript": 16424,
+    "PowerShell": 8684,
     "C": 4476,
     "Inno Setup": 2456,
-    "HTML": 669
+    "Shell": 2426,
+    "HTML": 1121,
+    "Dockerfile": 463
   },
   "weeks": [
-    {
-      "start": "2026-11-16",
-      "count": 0
-    },
     {
       "start": "2026-11-23",
       "count": 13
@@ -84,10 +93,62 @@
     },
     {
       "start": "2026-12-07",
-      "count": 14
+      "count": 22
+    },
+    {
+      "start": "2026-12-14",
+      "count": 2
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-14",
+      "repo": "moder-io/personal-panel",
+      "kind": "push",
+      "count": 2
+    },
+    {
+      "date": "2026-12-13",
+      "repo": "moder-io/nexo-pc",
+      "kind": "push",
+      "count": 1
+    },
+    {
+      "date": "2026-12-13",
+      "repo": "moder-io/nexo-ai",
+      "kind": "push",
+      "count": 1
+    },
+    {
+      "date": "2026-12-13",
+      "repo": "moder-io/nexo-pc",
+      "kind": "release",
+      "count": 1
+    },
+    {
+      "date": "2026-12-13",
+      "repo": "moder-io/nexo-ai",
+      "kind": "release",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12",
+      "repo": "moder-io/nexo-pc",
+      "kind": "push",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12",
+      "repo": "moder-io/nexo-pc",
+      "kind": "release",
+      "count": 1
+    },
+    {
+      "date": "2026-12-11",
+      "repo": "moder-io/evo",
+      "kind": "push",
+      "count": 2
+    },
     {
       "date": "2026-12-11",
       "repo": "moder-io/evo",
@@ -97,54 +158,6 @@
     {
       "date": "2026-12-10",
       "repo": "moder-io/nexo-pc",
-      "kind": "push",
-      "count": 1
-    },
-    {
-      "date": "2026-12-10",
-      "repo": "moder-io/nexo-pc",
-      "kind": "release",
-      "count": 1
-    },
-    {
-      "date": "2026-12-09",
-      "repo": "moder-io/personal-panel",
-      "kind": "push",
-      "count": 1
-    },
-    {
-      "date": "2026-12-08",
-      "repo": "moder-io/personal-panel",
-      "kind": "push",
-      "count": 1
-    },
-    {
-      "date": "2026-12-08",
-      "repo": "moder-io/evo",
-      "kind": "push",
-      "count": 1
-    },
-    {
-      "date": "2026-12-08",
-      "repo": "moder-io/nexo",
-      "kind": "push",
-      "count": 3
-    },
-    {
-      "date": "2026-12-08",
-      "repo": "moder-io/nexo-pc",
-      "kind": "push",
-      "count": 2
-    },
-    {
-      "date": "2026-12-08",
-      "repo": "moder-io/nexo-pc",
-      "kind": "release",
-      "count": 1
-    },
-    {
-      "date": "2026-12-07",
-      "repo": "moder-io/nexo",
       "kind": "push",
       "count": 1
     }
