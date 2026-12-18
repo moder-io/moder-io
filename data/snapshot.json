@@ -25,7 +25,7 @@
       "release": {
         "tag": "v1.4.2",
         "date": "2026-12-08",
-        "downloads": 8
+        "downloads": 9
       }
     },
     {
@@ -74,12 +74,13 @@
     "Kotlin": 99495,
     "Java": 40571,
     "CSS": 38510,
-    "JavaScript": 16424,
+    "JavaScript": 21251,
     "PowerShell": 8684,
     "C": 4476,
     "Inno Setup": 2456,
     "Shell": 2426,
     "HTML": 1121,
+    "Makefile": 932,
     "Dockerfile": 463
   },
   "weeks": [
@@ -97,10 +98,34 @@
     },
     {
       "start": "2026-12-14",
-      "count": 2
+      "count": 6
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-17",
+      "repo": "moder-endu/Study-Hub",
+      "kind": "push",
+      "count": 1
+    },
+    {
+      "date": "2026-12-17",
+      "repo": "moder-io/nexo-ai",
+      "kind": "push",
+      "count": 1
+    },
+    {
+      "date": "2026-12-17",
+      "repo": "moder-io/personal-panel",
+      "kind": "push",
+      "count": 1
+    },
+    {
+      "date": "2026-12-17",
+      "repo": "moder-io/nexo",
+      "kind": "push",
+      "count": 1
+    },
     {
       "date": "2026-12-14",
       "repo": "moder-io/personal-panel",
@@ -133,30 +158,6 @@
     },
     {
       "date": "2026-12-12",
-      "repo": "moder-io/nexo-pc",
-      "kind": "push",
-      "count": 1
-    },
-    {
-      "date": "2026-12-12",
-      "repo": "moder-io/nexo-pc",
-      "kind": "release",
-      "count": 1
-    },
-    {
-      "date": "2026-12-11",
-      "repo": "moder-io/evo",
-      "kind": "push",
-      "count": 2
-    },
-    {
-      "date": "2026-12-11",
-      "repo": "moder-io/evo",
-      "kind": "release",
-      "count": 1
-    },
-    {
-      "date": "2026-12-10",
       "repo": "moder-io/nexo-pc",
       "kind": "push",
       "count": 1
