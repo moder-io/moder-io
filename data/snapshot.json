@@ -23,9 +23,9 @@
       "fork": false,
       "license": "MIT",
       "release": {
-        "tag": "v1.4.2",
-        "date": "2026-12-08",
-        "downloads": 9
+        "tag": "v1.5.0",
+        "date": "2026-12-20",
+        "downloads": 6
       }
     },
     {
@@ -51,9 +51,9 @@
       "fork": false,
       "license": "MIT",
       "release": {
-        "tag": "v1.3.0",
-        "date": "2026-12-15",
-        "downloads": 20
+        "tag": "v1.5.0",
+        "date": "2026-12-21",
+        "downloads": 24
       }
     },
     {
@@ -68,13 +68,13 @@
     }
   ],
   "languages": {
-    "TypeScript": 286782,
+    "TypeScript": 293829,
     "Python": 268569,
-    "Rust": 165883,
+    "Rust": 172053,
     "Kotlin": 99495,
-    "Java": 40571,
-    "CSS": 38510,
-    "JavaScript": 21251,
+    "Java": 46138,
+    "CSS": 39537,
+    "JavaScript": 23073,
     "PowerShell": 8684,
     "C": 4476,
     "Inno Setup": 2456,
@@ -85,10 +85,6 @@
   },
   "weeks": [
     {
-      "start": "2026-11-23",
-      "count": 13
-    },
-    {
       "start": "2026-11-30",
       "count": 43
     },
@@ -98,10 +94,38 @@
     },
     {
       "start": "2026-12-14",
-      "count": 6
+      "count": 10
+    },
+    {
+      "start": "2026-12-21",
+      "count": 0
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-19",
+      "repo": "moder-io/personal-panel",
+      "kind": "push",
+      "count": 1
+    },
+    {
+      "date": "2026-12-17",
+      "repo": "moder-io/nexo-pc",
+      "kind": "push",
+      "count": 1
+    },
+    {
+      "date": "2026-12-17",
+      "repo": "moder-io/evo",
+      "kind": "push",
+      "count": 1
+    },
+    {
+      "date": "2026-12-17",
+      "repo": "moder-io/nexo",
+      "kind": "push",
+      "count": 2
+    },
     {
       "date": "2026-12-17",
       "repo": "moder-endu/Study-Hub",
@@ -121,12 +145,6 @@
       "count": 1
     },
     {
-      "date": "2026-12-17",
-      "repo": "moder-io/nexo",
-      "kind": "push",
-      "count": 1
-    },
-    {
       "date": "2026-12-14",
       "repo": "moder-io/personal-panel",
       "kind": "push",
@@ -141,24 +159,6 @@
     {
       "date": "2026-12-13",
       "repo": "moder-io/nexo-ai",
-      "kind": "push",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13",
-      "repo": "moder-io/nexo-pc",
-      "kind": "release",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13",
-      "repo": "moder-io/nexo-ai",
-      "kind": "release",
-      "count": 1
-    },
-    {
-      "date": "2026-12-12",
-      "repo": "moder-io/nexo-pc",
       "kind": "push",
       "count": 1
     }
