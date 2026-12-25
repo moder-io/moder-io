@@ -9,8 +9,8 @@
       "fork": false,
       "license": "Apache-2.0",
       "release": {
-        "tag": "v1.3.0",
-        "date": "2026-12-11",
+        "tag": "v1.3.1",
+        "date": "2026-12-24",
         "downloads": 12
       }
     },
@@ -23,8 +23,8 @@
       "fork": false,
       "license": "MIT",
       "release": {
-        "tag": "v1.5.0",
-        "date": "2026-12-20",
+        "tag": "v1.5.1",
+        "date": "2026-12-24",
         "downloads": 6
       }
     },
@@ -37,9 +37,9 @@
       "fork": false,
       "license": "MIT",
       "release": {
-        "tag": "v1.2.0",
-        "date": "2026-12-13",
-        "downloads": 2
+        "tag": "v1.2.1",
+        "date": "2026-12-24",
+        "downloads": 4
       }
     },
     {
@@ -51,9 +51,9 @@
       "fork": false,
       "license": "MIT",
       "release": {
-        "tag": "v1.5.0",
-        "date": "2026-12-21",
-        "downloads": 24
+        "tag": "v1.5.1",
+        "date": "2026-12-24",
+        "downloads": 20
       }
     },
     {
@@ -69,8 +69,8 @@
   ],
   "languages": {
     "TypeScript": 293829,
-    "Python": 268569,
-    "Rust": 172053,
+    "Python": 272903,
+    "Rust": 172846,
     "Kotlin": 99495,
     "Java": 46138,
     "CSS": 39537,
@@ -98,10 +98,40 @@
     },
     {
       "start": "2026-12-21",
-      "count": 0
+      "count": 5
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-24",
+      "repo": "moder-io/nexo-ai",
+      "kind": "push",
+      "count": 1
+    },
+    {
+      "date": "2026-12-24",
+      "repo": "moder-endu/Study-Hub",
+      "kind": "release",
+      "count": 1
+    },
+    {
+      "date": "2026-12-24",
+      "repo": "moder-io/evo",
+      "kind": "release",
+      "count": 1
+    },
+    {
+      "date": "2026-12-24",
+      "repo": "moder-io/nexo-pc",
+      "kind": "release",
+      "count": 1
+    },
+    {
+      "date": "2026-12-24",
+      "repo": "moder-io/nexo-ai",
+      "kind": "release",
+      "count": 1
+    },
     {
       "date": "2026-12-19",
       "repo": "moder-io/personal-panel",
@@ -129,36 +159,6 @@
     {
       "date": "2026-12-17",
       "repo": "moder-endu/Study-Hub",
-      "kind": "push",
-      "count": 1
-    },
-    {
-      "date": "2026-12-17",
-      "repo": "moder-io/nexo-ai",
-      "kind": "push",
-      "count": 1
-    },
-    {
-      "date": "2026-12-17",
-      "repo": "moder-io/personal-panel",
-      "kind": "push",
-      "count": 1
-    },
-    {
-      "date": "2026-12-14",
-      "repo": "moder-io/personal-panel",
-      "kind": "push",
-      "count": 2
-    },
-    {
-      "date": "2026-12-13",
-      "repo": "moder-io/nexo-pc",
-      "kind": "push",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13",
-      "repo": "moder-io/nexo-ai",
       "kind": "push",
       "count": 1
     }
