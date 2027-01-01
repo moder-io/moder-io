@@ -11,7 +11,7 @@
       "release": {
         "tag": "v1.3.1",
         "date": "2026-12-24",
-        "downloads": 12
+        "downloads": 15
       }
     },
     {
@@ -51,8 +51,8 @@
       "fork": false,
       "license": "MIT",
       "release": {
-        "tag": "v1.6.0",
-        "date": "2026-12-25",
+        "tag": "v1.7.0",
+        "date": "2026-12-29",
         "downloads": 20
       }
     },
@@ -68,19 +68,19 @@
     }
   ],
   "languages": {
-    "TypeScript": 300940,
-    "Python": 272903,
-    "Rust": 172846,
+    "TypeScript": 303317,
+    "Python": 280375,
+    "Rust": 174440,
     "Kotlin": 99495,
     "Java": 49993,
-    "CSS": 39537,
+    "CSS": 39825,
     "JavaScript": 28237,
     "PowerShell": 8684,
     "C": 4476,
     "Inno Setup": 2456,
     "Shell": 2426,
     "HTML": 1121,
-    "Makefile": 997,
+    "Makefile": 1033,
     "Dockerfile": 463
   },
   "weeks": [
@@ -98,10 +98,22 @@
     },
     {
       "start": "2026-12-28",
-      "count": 1
+      "count": 3
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-30",
+      "repo": "moder-io/evo",
+      "kind": "push",
+      "count": 1
+    },
+    {
+      "date": "2026-12-29",
+      "repo": "moder-io/personal-panel",
+      "kind": "push",
+      "count": 1
+    },
     {
       "date": "2026-12-28",
       "repo": "moder-io/nexo-pc",
@@ -116,13 +128,13 @@
     },
     {
       "date": "2026-12-24",
-      "repo": "moder-io/evo",
+      "repo": "moder-io/nexo",
       "kind": "push",
       "count": 1
     },
     {
       "date": "2026-12-24",
-      "repo": "moder-io/nexo",
+      "repo": "moder-io/evo",
       "kind": "push",
       "count": 1
     },
@@ -148,18 +160,6 @@
       "date": "2026-12-24",
       "repo": "moder-io/nexo-pc",
       "kind": "release",
-      "count": 1
-    },
-    {
-      "date": "2026-12-24",
-      "repo": "moder-io/nexo-ai",
-      "kind": "release",
-      "count": 1
-    },
-    {
-      "date": "2026-12-19",
-      "repo": "moder-io/personal-panel",
-      "kind": "push",
       "count": 1
     }
   ]
